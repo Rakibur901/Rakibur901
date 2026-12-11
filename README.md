@@ -16,7 +16,7 @@ Dhaka, Bangladesh · Open to AI/ML Internships, Research Collaborations & Remote
 | :--- | :--- | :--- |
 | **[FitLife ML Pipeline](https://github.com/Rakibur901/fitlife-ml-pipeline)** | Machine Learning (Supervised & Unsupervised) | Python, scikit-learn, NumPy, Pandas, PCA, K-Means |
 | **[3D Multiplayer FPS Arena](https://github.com/Rakibur901/opengl-3d-fps-arena)** | 3D Graphics, Physics & Networking | Python, PyOpenGL, GLUT/GLU, Sockets, Multithreading |
-| **[MediTrack BD](https://github.com/Saiful101/CSE370-Project-MediTrack-BD)** *(Contributor)* | Healthcare Systems & Analytics | MySQL, Go/PHP, HTML, CSS |
+| **[MediTrack BD](https://github.com/Rakibur901/CSE370-Project-MediTrack-BD)** *(Contributor)* | Healthcare Systems & Analytics | MySQL, Go/PHP, HTML, CSS |
 | **PassageAI** *(CSE470)* | AI-Assisted Study Abroad Platform | Python (FastAPI), Java (Spring Boot), PostgreSQL, React/TS |
 
 ---
@@ -30,4 +30,6 @@ Dhaka, Bangladesh · Open to AI/ML Internships, Research Collaborations & Remote
 ---
 
 ### Connect
-- **LinkedIn:** [linkedin.com/in/rakibur-rahman-a48450282](https://www.linkedin.com/in/rakibur-rahman-a48450282/)
+- **Portfolio & Resume:** [rakibur901.github.io](https://rakibur901.github.io)
+- **LinkedIn:** [linkedin.com/in/rakibur-rahman-ai](https://www.linkedin.com/in/rakibur-rahman-ai/)
+- **Email:** rakibur901@gmail.com
