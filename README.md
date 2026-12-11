@@ -1,7 +1,7 @@
 # Hi, I'm Rakibur Rahman
 
 **Undergraduate CS Researcher & Aspiring AI/ML Engineer**  
-B.Sc. in Computer Science and Engineering @ **BRAC University** (CGPA 3.7+ · Expected Oct 2027)  
+B.Sc. in Computer Science and Engineering @ **BRAC University** (Expected Oct 2027)  
 Dhaka, Bangladesh · Open to AI/ML Internships, Research Collaborations & Remote Roles
 
 ---
